@@ -1,0 +1,8 @@
+/build/
+/bin/
+/SESSION01/
+/.vs/
+/out/
+CMakeUserPresets.json
+*.user
+/wasm-game/levels/
